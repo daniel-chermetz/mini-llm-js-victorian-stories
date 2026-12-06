@@ -1,7 +1,7 @@
-Note: this is an outdated version of this project, with the new version available at this link: https://daniel-chermetz.github.io/mini-llm-js-victorian-stories-linear-attn-instruct/
+# Note: this is an outdated version of this project, with the new version available at this link: https://daniel-chermetz.github.io/mini-llm-js-victorian-stories-linear-attn-instruct/
 
-# A story-teller LLM in the style of 19th century Victorian Britain
-# https://daniel-chermetz.github.io/mini-llm-js-victorian-stories/
+A story-teller LLM in the style of 19th century Victorian Britain
+https://daniel-chermetz.github.io/mini-llm-js-victorian-stories/
 
 Small language model trained on short stories in the genres of romance and Gothic suspence, premised on magical realism, and all in the style of 19th century Victorian Britain.
 
