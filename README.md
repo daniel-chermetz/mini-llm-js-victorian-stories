@@ -1,4 +1,7 @@
 # Note: this is an outdated version of this project, with the new version available at this link: https://daniel-chermetz.github.io/mini-llm-js-victorian-stories-linear-attn-instruct/
+(But on some systems the older version may be preferable as it requires less GPU memory.)
+
+# The description of and links to the now outdated version continue below:
 
 A story-teller LLM in the style of 19th century Victorian Britain
 https://daniel-chermetz.github.io/mini-llm-js-victorian-stories/
